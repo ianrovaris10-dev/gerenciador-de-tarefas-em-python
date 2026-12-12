@@ -2,22 +2,22 @@
 
 Projeto desenvolvido durante o curso de **Algoritmos em Python** da **FATEC**.
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 Este projeto foi criado com o objetivo de praticar lógica de programação utilizando Python. O sistema funciona pelo terminal e permite gerenciar uma lista de tarefas.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
-- ✅ Adicionar tarefas
-- 📋 Listar tarefas
-- ✏️ Editar tarefas
-- ❌ Excluir tarefas
+-  Adicionar tarefas
+-  Listar tarefas
+-  Editar tarefas
+-  Excluir tarefas
 
-## 🛠️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 - Python
 
-## 🎯 Objetivo
+##  Objetivo
 
 Praticar conceitos fundamentais de programação, como:
 
@@ -28,7 +28,7 @@ Praticar conceitos fundamentais de programação, como:
 - Funções
 - Entrada e saída de dados
 
-## ▶️ Como executar
+##  Como executar
 
 1. Clone este repositório.
 2. Abra a pasta do projeto.
